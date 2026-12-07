@@ -2,12 +2,12 @@
 
 :root {
   --ink: #f4f2ed;
-  --muted: #aeb8c4;
+  --muted: #b8d2d0;
   --gold: #d8bd63;
   --gold-soft: rgba(216, 189, 99, .18);
-  --navy: #06111f;
-  --panel: rgba(13, 29, 47, .76);
-  --line: rgba(220, 231, 240, .13);
+  --navy: #06383b;
+  --panel: rgba(5, 55, 59, .78);
+  --line: rgba(190, 238, 229, .18);
 }
 
 * { box-sizing: border-box; }
@@ -17,9 +17,9 @@ body {
   min-height: 100vh;
   color: var(--ink);
   background:
-    radial-gradient(ellipse at 78% 22%, rgba(26, 76, 101, .34), transparent 34rem),
-    radial-gradient(ellipse at 8% 70%, rgba(15, 58, 79, .24), transparent 32rem),
-    linear-gradient(145deg, #071525 0%, #030912 58%, #061321 100%);
+    radial-gradient(ellipse at 78% 22%, rgba(75, 210, 190, .30), transparent 34rem),
+    radial-gradient(ellipse at 8% 70%, rgba(26, 153, 145, .28), transparent 32rem),
+    linear-gradient(145deg, #087e78 0%, #064d50 48%, #032f3b 100%);
   font-family: 'DM Sans', sans-serif;
   font-weight: 300;
   line-height: 1.7;
@@ -50,7 +50,7 @@ a { color: inherit; }
   justify-content: space-between;
   gap: 28px;
   border-bottom: 1px solid var(--line);
-  background: rgba(4, 13, 24, .78);
+  background: rgba(3, 48, 52, .84);
   backdrop-filter: blur(14px);
 }
 .brand {
@@ -192,7 +192,7 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   min-height: 190px;
   padding: 28px;
   border: 1px solid var(--line);
-  background: linear-gradient(145deg, rgba(18, 43, 64, .72), rgba(7, 18, 31, .72));
+  background: linear-gradient(145deg, rgba(13, 91, 87, .78), rgba(4, 48, 54, .82));
 }
 .info-card .number { color: var(--gold); font-size: .65rem; letter-spacing: .2em; }
 .info-card h3 { margin: 18px 0 10px; font-family: 'Playfair Display', Georgia, serif; font-size: 1.55rem; font-weight: 400; }
@@ -212,7 +212,7 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   min-height: 84px;
   padding: 22px 24px;
   border-left: 2px solid var(--gold);
-  background: rgba(216,189,99,.06);
+  background: rgba(82, 194, 177, .10);
   color: var(--muted);
 }
 .contact-detail {
