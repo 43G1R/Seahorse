@@ -1,36 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore seahorse aquaculture, husbandry, habitat care, and conservation.">
-  <title>Industries | Seahorse Aquaculture &amp; Husbandry</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industries | Seahorse Aquaculture</title>
   <link rel="stylesheet" href="./Background-Aquamarine.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="Home.html"><span class="brand-mark">Σ</span></a>
-    <nav aria-label="Main navigation">
-      <a href="About.html">About</a>
-      <a href="Industries.html">Industries</a>
-      <a href="Research.html">Research</a>
-      <a href="Contact.html">Contact</a>
-    </nav>
-    <div class="header-note"> </div>
-  </header>
+
+<header class="site-header">
+  <a class="brand" href="Home.html">
+    <span class="brand-mark">Σ</span>
+    SEAHORSE
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="About.html">About</a>
+    <a href="Industries.html" aria-current="page">Industries</a>
+    <a href="Research.html">Research</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+
+  <div class="header-note">MARINE SYSTEMS</div>
+</header>
 
 <main>
-  <section class="page-intro">
-    <p class="eyebrow">Industries — Marine systems</p>
-    <h1>Where care meets <em>conservation.</em></h1>
-    <p class="hero-copy">
-      Explore the applications of our Hippocampus Tank Monitoring
-      System in aquatic care, aquarium management, marine research,
-      and education.
-    </p>
-  </section>
 
   <!-- INDUSTRY SHOWCASE -->
-   <section class="industry-section">
+  <section class="industry-section">
 
     <p class="eyebrow">Applications — Marine Technology</p>
     <h1 class="industry-heading">
@@ -41,26 +38,45 @@
       Our monitoring system can be applied to different fields
       involving aquatic environments, marine research, and
       responsible animal care.
-    </p
+    </p>
+
+    <!-- FEATURED IMAGE -->
+    <div class="industry-showcase">
+
+      <img
+        id="industry-image"
+        src="./images/aquaculture.jpg"
+        alt="Aquaculture application">
+
+      <div class="industry-overlay">
+        <h2 id="industry-title">Aquaculture</h2>
+        <p id="industry-description">
+          Supporting aquatic animal care through continuous
+          monitoring of important water conditions.
+        </p>
+      </div>
+
+    </div>
+
     <!-- INDUSTRY BUTTONS -->
     <div class="industry-buttons">
 
       <button class="industry-btn active"
-        data-image="images/Aquaculture.jpg"
+        data-image="./images/aquaculture.jpg"
         data-title="Aquaculture"
-        data-description="Supporting aquatic animal care through monitoring of temperature, TDS, and other important water conditions.">
+        data-description="Supporting aquatic animal care through continuous monitoring of temperature, dissolved solids, and other water conditions.">
         Aquaculture
       </button>
 
       <button class="industry-btn"
-        data-image="images/Aquarium.jpg"
+        data-image="./images/aquarium.jpg"
         data-title="Aquarium Management"
         data-description="Helping aquarium facilities observe water conditions and maintain suitable environments for aquatic organisms.">
         Aquarium Management
       </button>
 
       <button class="industry-btn"
-        data-image="images/Research.jpg"
+        data-image="./images/research.jpg"
         data-title="Marine Research"
         data-description="Providing recorded environmental data that researchers can use to study aquatic organisms and their living conditions.">
         Marine Research
@@ -74,73 +90,85 @@
       </button>
 
     </div>
+
   </section>
 
   <!-- BOTTOM SECTION -->
-  <section class="section industry-bottom">
-    <p class="eyebrow">Our perspective</p>
+  <section class="industry-bottom">
+
+    <p class="eyebrow">Our Technology</p>
 
     <h2 class="section-heading">
       Engineered for <em>Aquatic Environments.</em>
     </h2>
 
-    <p class="section-copy">
-      Our Hippocampus Tank Monitoring System combines ESP32
-      technology, environmental sensors, and cloud-based
-      recording to support more accessible and efficient
-      aquatic environment monitoring.
+    <p class="industry-bottom-copy">
+      Our Hippocampus Tank Monitoring System combines
+      electronic sensors, ESP32 technology, and cloud-based
+      recording to make aquatic environment monitoring
+      more accessible and efficient.
     </p>
 
     <div class="card-grid">
 
       <article class="info-card">
-        <span class="number">01 / MONITORING</span>
+        <span class="number">01 — MONITORING</span>
         <h3>Real-Time Data</h3>
-        <p>Collecting and uploading sensor readings to the cloud.</p>
+        <p>Collecting and displaying environmental sensor readings.</p>
       </article>
 
       <article class="info-card">
-        <span class="number">02 / CONTROL</span>
+        <span class="number">02 — CONTROL</span>
         <h3>Manual Adjustment</h3>
-        <p>Allowing researchers to manually adjust tank conditions.</p>
+        <p>Allowing researchers to adjust tank conditions.</p>
       </article>
 
       <article class="info-card">
-        <span class="number">03 / FILTRATION</span>
+        <span class="number">03 — FILTRATION</span>
         <h3>Water Circulation</h3>
         <p>Filtering and circulating water to help maintain cleanliness.</p>
       </article>
 
     </div>
 
-    <div class="hero-meta">
-      <a href="Research.html">Explore our research</a>
-    </div>
   </section>
+
 </main>
 
-<script>
-  const buttons = document.querySelectorAll(".industry-btn");
-  const image = document.getElementById("industry-image");
-  const title = document.getElementById("industry-title");
-  const description = document.getElementById("industry-description");
+<footer class="site-footer">
+  <span><strong>SEAHORSE</strong> — AQUACULTURE &amp; HUSBANDRY</span>
+  <span><a href="Contact.html">Get in touch</a></span>
+</footer>
 
-  buttons.forEach(button => {
+<script>
+  const industryButtons = document.querySelectorAll(".industry-btn");
+
+  const industryImage = document.getElementById("industry-image");
+  const industryTitle = document.getElementById("industry-title");
+  const industryDescription = document.getElementById("industry-description");
+
+  industryButtons.forEach(button => {
     button.addEventListener("click", () => {
 
-      buttons.forEach(btn => btn.classList.remove("active"));
+      industryButtons.forEach(btn => btn.classList.remove("active"));
+
       button.classList.add("active");
 
-      image.style.opacity = "0";
+      industryImage.style.opacity = "0";
 
       setTimeout(() => {
-        image.src = button.dataset.image;
-        image.alt = button.dataset.title;
-        title.textContent = button.dataset.title;
-        description.textContent = button.dataset.description;
-        image.style.opacity = "1";
+        industryImage.src = button.dataset.image;
+        industryImage.alt = button.dataset.title;
+
+        industryTitle.textContent = button.dataset.title;
+        industryDescription.textContent = button.dataset.description;
+
+        industryImage.style.opacity = "1";
       }, 200);
 
     });
   });
 </script>
+
+</body>
+</html>
