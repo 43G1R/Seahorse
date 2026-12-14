@@ -308,8 +308,31 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   object-position: center;
 }
 
+/* INDUSTRIES PAGE */
 
-/* INDUSTRY SHOWCASE */
+.industry-section {
+  padding: 65px 0 85px;
+}
+
+.industry-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.industry-heading em {
+  color: var(--gold);
+}
+
+.industry-intro {
+  color: var(--muted);
+  font-size: .9rem;
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+/* FEATURED IMAGE */
 
 .industry-showcase {
   position: relative;
@@ -317,8 +340,8 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   height: 430px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--navy);
+  border-radius: 10px;
+  background: #032f3b;
 }
 
 .industry-showcase img {
@@ -334,10 +357,10 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   bottom: 0;
   left: 0;
   width: 100%;
-  padding: 65px 28px 25px;
+  padding: 55px 30px 25px;
   background: linear-gradient(
     transparent,
-    rgba(0, 30, 35, .92)
+    rgba(0, 25, 30, .92)
   );
 }
 
@@ -345,36 +368,38 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.8rem;
   font-weight: 400;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
+  color: white;
 }
 
 .industry-overlay p {
   color: #d0dfdc;
   font-size: .85rem;
-  max-width: 650px;
+  max-width: 600px;
   margin: 0;
 }
 
-/* BUTTONS */
+/* INDUSTRY BUTTONS */
 
 .industry-buttons {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 25px;
+  margin-top: 24px;
 }
 
 .industry-btn {
   padding: 12px 20px;
-  color: var(--ink);
   background: transparent;
+  color: var(--ink);
   border: 1px solid var(--line);
   border-radius: 4px;
   font-family: 'DM Sans', sans-serif;
-  font-size: .72rem;
+  font-size: .7rem;
+  letter-spacing: .08em;
   cursor: pointer;
-  transition: .25s ease;
+  transition: all .25s ease;
 }
 
 .industry-btn:hover,
@@ -388,22 +413,47 @@ h1 em, .display-title em { color: var(--gold); font-weight: 400; }
 
 .industry-bottom {
   text-align: center;
+  padding: 70px 0 90px;
+  border-top: 1px solid var(--line);
 }
 
 .industry-bottom .section-heading {
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto 16px;
 }
 
-.industry-bottom .section-copy {
-  margin-left: auto;
-  margin-right: auto;
+.industry-bottom-copy {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: .88rem;
 }
 
 .industry-bottom .card-grid {
   text-align: left;
+  margin-top: 35px;
 }
 
+@media (max-width: 800px) {
+  .industry-showcase {
+    height: 340px;
+  }
+
+  .industry-buttons {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 430px) {
+  .industry-showcase {
+    height: 280px;
+  }
+
+  .industry-btn {
+    flex: 1 1 45%;
+    padding: 10px;
+    font-size: .62rem;
+  }
+}
 /* MOBILE */
 
 @media (max-width: 800px) {
