@@ -1,46 +1,133 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore seahorse aquaculture, husbandry, habitat care, and conservation.">
-  <title>Industries | Seahorse Aquaculture &amp; Husbandry</title>
-  <link rel="stylesheet" href="./Background-Aquamarine.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="Home.html"><span class="brand-mark">Σ</span></a>
-    <nav aria-label="Main navigation">
-      <a href="About.html">About</a>
-      <a href="Industries.html">Industries</a>
-      <a href="Research.html">Research</a>
-      <a href="Contact.html">Contact</a>
-    </nav>
-    <div class="header-note"> </div>
-  </header>
 
-  <main>
-    <section class="page-intro">
-      <p class="eyebrow">Industries — Marine systems</p>
-      <h1>Where care meets <em>conservation.</em></h1>
-      <p class="hero-copy">Explore the fields connected to responsible seahorse care, aquatic habitat design, and the protection of marine ecosystems.</p>
-    </section>
-    <section class="section">
-      <p class="eyebrow">Areas of focus</p>
-      <h2 class="section-heading">A connected approach to <em>marine life.</em></h2>
-      <p class="section-copy">Our thesis focuses on seahorse husbandry and an emulated habitat. These related areas provide context for understanding how responsible care and conservation can support marine life.</p>
-      <div class="card-grid">
-        <article class="info-card"><span class="number">01 / AQUACULTURE</span><h3>Seahorse aquaculture</h3><p>Explore the cultivation and responsible raising of seahorses in a carefully managed environment.</p></article>
-        <article class="info-card"><span class="number">02 / AQUATIC SYSTEMS</span><h3>Habitat design</h3><p>Focus on designing an emulated habitat with conditions intended to support seahorse health and well-being.</p></article>
-        <article class="info-card"><span class="number">03 / CONSERVATION</span><h3>Marine conservation</h3><p>Promote awareness of seahorse conservation and the importance of protecting coastal ecosystems.</p></article>
+<main>
+  <section class="page-intro">
+    <p class="eyebrow">Industries — Marine systems</p>
+    <h1>Where care meets <em>conservation.</em></h1>
+    <p class="hero-copy">
+      Explore the applications of our Hippocampus Tank Monitoring
+      System in aquatic care, aquarium management, marine research,
+      and education.
+    </p>
+  </section>
+
+  <!-- INDUSTRY SHOWCASE -->
+  <section class="section">
+    <p class="eyebrow">Industry applications</p>
+
+    <div class="industry-showcase">
+      <img
+        id="industry-image"
+        src="./images/aquaculture.jpg"
+        alt="Aquaculture application">
+
+      <div class="industry-overlay">
+        <h2 id="industry-title">Aquaculture</h2>
+        <p id="industry-description">
+          Supporting aquatic animal care through monitoring
+          of important water conditions.
+        </p>
       </div>
-    </section>
-    <section class="section">
-      <p class="eyebrow">Our perspective</p>
-      <h2 class="section-heading">Responsible practices for <em>the future.</em></h2>
-      <p class="section-copy">The project brings together husbandry, habitat planning, and conservation awareness. Its goal is to contribute knowledge that may support future breeding and preservation efforts.</p>
-      <div class="hero-meta"><a href="Research.html">Explore our research</a></div>
-    </section>
-  </main>
-  <footer class="site-footer"><span><strong>SEAHORSE</strong> — AQUACULTURE &amp; HUSBANDRY</span><span><a href="Contact.html">Get in touch</a></span></footer>
-</body>
-</html>
+    </div>
+
+    <!-- INDUSTRY BUTTONS -->
+    <div class="industry-buttons">
+
+      <button class="industry-btn active"
+        data-image="./images/aquaculture.jpg"
+        data-title="Aquaculture"
+        data-description="Supporting aquatic animal care through monitoring of temperature, TDS, and other important water conditions.">
+        Aquaculture
+      </button>
+
+      <button class="industry-btn"
+        data-image="./images/aquarium.jpg"
+        data-title="Aquarium Management"
+        data-description="Helping aquarium facilities observe water conditions and maintain suitable environments for aquatic organisms.">
+        Aquarium Management
+      </button>
+
+      <button class="industry-btn"
+        data-image="./images/research.jpg"
+        data-title="Marine Research"
+        data-description="Providing recorded environmental data that researchers can use to study aquatic organisms and their living conditions.">
+        Marine Research
+      </button>
+
+      <button class="industry-btn"
+        data-image="./images/education.jpg"
+        data-title="Education"
+        data-description="Demonstrating the practical use of ESP32, sensors, and IoT technology in marine science and engineering education.">
+        Education
+      </button>
+
+    </div>
+  </section>
+
+  <!-- BOTTOM SECTION -->
+  <section class="section industry-bottom">
+    <p class="eyebrow">Our perspective</p>
+
+    <h2 class="section-heading">
+      Engineered for <em>Aquatic Environments.</em>
+    </h2>
+
+    <p class="section-copy">
+      Our Hippocampus Tank Monitoring System combines ESP32
+      technology, environmental sensors, and cloud-based
+      recording to support more accessible and efficient
+      aquatic environment monitoring.
+    </p>
+
+    <div class="card-grid">
+
+      <article class="info-card">
+        <span class="number">01 / MONITORING</span>
+        <h3>Real-Time Data</h3>
+        <p>Collecting and uploading sensor readings to the cloud.</p>
+      </article>
+
+      <article class="info-card">
+        <span class="number">02 / CONTROL</span>
+        <h3>Manual Adjustment</h3>
+        <p>Allowing researchers to manually adjust tank conditions.</p>
+      </article>
+
+      <article class="info-card">
+        <span class="number">03 / FILTRATION</span>
+        <h3>Water Circulation</h3>
+        <p>Filtering and circulating water to help maintain cleanliness.</p>
+      </article>
+
+    </div>
+
+    <div class="hero-meta">
+      <a href="Research.html">Explore our research</a>
+    </div>
+  </section>
+</main>
+
+<script>
+  const buttons = document.querySelectorAll(".industry-btn");
+  const image = document.getElementById("industry-image");
+  const title = document.getElementById("industry-title");
+  const description = document.getElementById("industry-description");
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+
+      buttons.forEach(btn => btn.classList.remove("active"));
+      button.classList.add("active");
+
+      image.style.opacity = "0";
+
+      setTimeout(() => {
+        image.src = button.dataset.image;
+        image.alt = button.dataset.title;
+        title.textContent = button.dataset.title;
+        description.textContent = button.dataset.description;
+        image.style.opacity = "1";
+      }, 200);
+
+    });
+  });
+</script>
